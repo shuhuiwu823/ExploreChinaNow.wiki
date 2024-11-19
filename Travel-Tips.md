@@ -1,3 +1,4 @@
+# Paymant Setup
 Overview
 The PaySetup React component is a guide for understanding payment methods in China, focusing on mobile wallets such as Alipay and WeChat Pay. It uses React-Bootstrap for layout and styling, providing a user-friendly interface with sections explaining key payment methods, additional payment options, QR code functionality, and financial details like transaction limits and fees.
 
@@ -34,3 +35,10 @@ Styling:
 Custom styles for Card headers and Accordion buttons.
 Prevents focus outlines and box-shadow effects for a clean UI.
 <img width="1680" alt="image" src="https://github.com/user-attachments/assets/712cb176-80e8-4f57-ba9a-58f20370a7a7">
+# Visa Policy Info
+Introduction to China's various visa policies：
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/764fd7d0-28c5-4b85-8e5b-80bf5d700304">
+<img width="843" alt="image" src="https://github.com/user-attachments/assets/411f5016-3f24-45d7-988f-8eb604515d81">
+<img width="1679" alt="image" src="https://github.com/user-attachments/assets/011eb5b7-7e64-46d5-828e-047c6b793b83">
+<img width="1680" alt="image" src="https://github.com/user-attachments/assets/9ccf583a-fb80-4d26-9ebb-a22b3dbc9cf1">
+
