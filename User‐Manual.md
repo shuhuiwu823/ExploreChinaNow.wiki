@@ -16,7 +16,7 @@
 ![image](https://github.com/user-attachments/assets/8b7d4769-3701-4ce5-94e8-70fa6f51320b)
 
 * Pagination is available at the bottom of the page.
-![image](https://github.com/user-attachments/assets/ec9be04c-023b-4701-83ab-be4a5ca7dbed)
+![image](https://github.com/user-attachments/assets/d9ec9b92-9b71-416d-8275-335a42ccb0d8)
 
 
 ## 2. Add Blog Information
