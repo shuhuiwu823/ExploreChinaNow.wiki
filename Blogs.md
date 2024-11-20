@@ -1,6 +1,4 @@
-# Use Instructions
-
-## 1. Browse and Search Blogs Information
+# 1. Browse and Search Blogs Information
 ![image](https://github.com/user-attachments/assets/83a81501-0e38-49dc-9906-26d16eb1a2e9)
 
 * Use the search bar to perform a fuzzy search by clicking the **Search** button. Click **Clear** to restore the original display.
@@ -19,7 +17,7 @@
 ![image](https://github.com/user-attachments/assets/d9ec9b92-9b71-416d-8275-335a42ccb0d8)
 
 
-## 2. Add Blog Information
+# 2. Add Blog Information
 * Click the **Add Post** button to navigate to the "Add New Post" page. If not logged in, you will be required to log in to use this feature.
 ![image](https://github.com/user-attachments/assets/21adf040-dbe3-44f0-a64c-832d4ddefe71)
 
@@ -36,7 +34,7 @@
 ![image](https://github.com/user-attachments/assets/df8861d7-7e89-4ba6-a3ed-f908f58f75cf)
 
 
-## 3. View and Delete User Blogs
+# 3. View and Delete User Blogs
 * If logged in, click the avatar in the top-right corner of the header to navigate to the **Profile** page.
 * On the profile page, the right panel displays user information, while the left panel shows blogs created by the user.
 ![image](https://github.com/user-attachments/assets/0dc89be4-2746-45b8-9fc3-7901c0fb3df6)
