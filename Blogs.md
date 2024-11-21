@@ -34,17 +34,17 @@
 ![image](https://github.com/user-attachments/assets/df8861d7-7e89-4ba6-a3ed-f908f58f75cf)
 
 
-# 3. View and Delete User Blogs
+# 3. View and Delete User's Blogs
 * If logged in, click the avatar in the top-right corner of the header to navigate to the **Profile** page.
 * On the profile page, the right panel displays user information, while the left panel shows blogs created by the user.
-![image](https://github.com/user-attachments/assets/0dc89be4-2746-45b8-9fc3-7901c0fb3df6)
+![image](https://github.com/user-attachments/assets/668b023a-46fc-4386-a5ce-edb605e8ba94)
 
-* These blogs will include an image box. If no images are available, a blank gray box will be shown. If images are available, only the first uploaded image will be displayed.
-![image](https://github.com/user-attachments/assets/ed07188d-2c0e-4198-b072-07ee91216a7c)
-![image](https://github.com/user-attachments/assets/1d3ecce2-61c7-4159-8b7a-b146c075bf30)
+* These blogs will include an image box. If no images are available, no picture will be shown. If images are available, only the first uploaded image will be displayed.
+![image](https://github.com/user-attachments/assets/cee3c3b1-ab22-43a1-9056-37b4e183db88)
+![image](https://github.com/user-attachments/assets/a660ec05-7d4e-47c5-bfb7-a7b95b9690e0)
 
 * You can click "Expand" to view the full blog content.
-![image](https://github.com/user-attachments/assets/05e2f23b-45ee-4e5a-9882-4d6225d063e5)
+![image](https://github.com/user-attachments/assets/66e491d3-94e2-4d95-8c66-3da686ce26dc)
 
 * Users can click the **Delete** button to remove unwanted blogs. The data will update after deletion.
 ![image](https://github.com/user-attachments/assets/21bb8134-39f5-4105-b74b-c5e0c327e57f)
