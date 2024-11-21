@@ -3,8 +3,9 @@
 ### 1. Navigate to the Sign-In Page: 
 On the home page, click the green "Sign In" button under the "Join Our Community" section, or click the rightmost "Sign In" button in nav bar, which is at the top of the page.
 
-![Sign In button](https://github.com/user-attachments/assets/f0634f38-2ccc-4887-bb4a-bc5f7b701c16)
-![Sign In button at nav bar](https://github.com/user-attachments/assets/3e2a457f-3c8c-409f-b12e-d820bb9e8d72)
+![Sign In button](https://github.com/user-attachments/assets/b276ed00-9502-46fe-bb54-4f051e9cef2a)
+![Sign In link in the navbar](https://github.com/user-attachments/assets/ef82928c-4d46-40ae-bdfc-911381460633)
+
 
 ### 2. Sign In Page:
 In the "Sign In" page, you can see a image of Shanghai Oriental Pearl Tower on the left part, and Sign In field is on the right part. In the Sign In section, there are two input fields for Email and Password separately. After typing in the correct email and password, user should press the blue Login button to sign in.
