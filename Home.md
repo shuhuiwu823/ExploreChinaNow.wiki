@@ -1,4 +1,3 @@
-#### **Home Page**
 **Purpose**: The Home Page introduces users to the ExploreChinaNow website, providing an overview of features and guiding them to explore various sections.
 
 1. **Welcome Section**:
